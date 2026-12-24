@@ -1,0 +1,22 @@
+{
+    "title": "Fast Lane",
+    "config": {
+        "step": {
+            "user": {
+                "title": "Set up Fast Lane",
+                "description": "Add a sensor with the current price of the Fast Lane (הנתיב המהיר) to Tel Aviv?"
+            }
+        },
+        "error": {
+            "cannot_connect": "Couldn't reach the Fast Lane website.",
+            "price_not_found": "Couldn't find the price on the Fast Lane website. The site may have changed."
+        }
+    },
+    "entity": {
+        "sensor": {
+            "price": {
+                "name": "Price"
+            }
+        }
+    }
+}

@@ -1,0 +1,14 @@
+{
+  "domain": "fastlane",
+  "name": "Fast Lane",
+  "codeowners": ["@epopcop"],
+  "config_flow": true,
+  "dependencies": [],
+  "documentation": "https://github.com/epopcop/fastlane_ha",
+  "integration_type": "service",
+  "iot_class": "cloud_polling",
+  "issue_tracker": "https://github.com/epopcop/fastlane_ha/issues",
+  "requirements": ["beautifulsoup4>=4.13.3"],
+  "single_config_entry": true,
+  "version": "1.0.0"
+}
